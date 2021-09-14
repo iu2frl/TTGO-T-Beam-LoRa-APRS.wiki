@@ -27,3 +27,22 @@ Once complete, “Done! Flashing is complete!” will be shown for configuration
 Wait for procedure to finish and keep reading
 
 # Configuring parameters
+Wait for the board to reboot, connect to "N0CALL AP" WiFi network, password is: xxxxxxxxxx (10 times "x") and point your browser to "192.168.4.1"
+
+## WiFi Settings
+you can scan for local SSID or manually type in name and password
+
+## APRS Settings
+These are main APRS settings such as callsign, SSID and symbol (refer to: http://www.aprs.org/symbols.html). Please remember to turn ON GPS in order to use it as a tracker
+
+## Device Settings
+These are main device settings, hover the mouse on the checkboxes and explainations will appear
+Note: as of 09/2021 "Auto Power OFF" is enabled only with TBEAM 1.0, it will turn board off after unplugging USB
+
+## Received
+Here is the list of recently received stations with some details
+
+## Actions
+
+## Update
+This box allows firmware to be uploaded via OTA
