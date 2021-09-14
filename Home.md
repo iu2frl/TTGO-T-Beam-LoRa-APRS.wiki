@@ -43,6 +43,7 @@ Note: as of 09/2021 "Auto Power OFF" is enabled only with TBEAM 1.0, it will tur
 Here is the list of recently received stations with some details
 
 ## Actions
+Some shortcuts to useful functions such as manually send beacon
 
 ## Update
 This box allows firmware to be uploaded via OTA
